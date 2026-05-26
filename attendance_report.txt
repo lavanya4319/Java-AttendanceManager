@@ -1,0 +1,4 @@
+--- ATTENDANCE REPORT ---
+ID: 101 | Name: Padala Lavanya | Status: PRESENT
+ID: 102 | Name: Rahul Sharma | Status: PRESENT
+ID: 103 | Name: Sneha Reddy | Status: ABSENT
